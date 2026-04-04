@@ -3,21 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Layout</title>
+    <link rel="stylesheet" href="./styles.css">
+    <title>Блог</title>
 </head>
 <body>
-    <header>
+    <header class="header">
         <!-- Навигация -->
-        <nav aria-label="Навигация">
-            <a href="/">
-                <p class="logo">B</p>
+        <nav class="nav" aria-label="Навигация">
+            <a class="nav__logo" href="#">
+                <p>B</p>
                 <span>Мой блог</span>
             </a>
 
             <ul>
-                <li><a href="">HTML и CSS</a></li>
-                <li><a href="">Frontend</a></li>
-                <li><a href="">Backend</a></li>
+                <li><a href="#">HTML и CSS</a></li>
+                <li><a href="#">Frontend</a></li>
+                <li><a href="#">Backend</a></li>
             </ul>
 
             <form role="search">
@@ -29,22 +30,24 @@
     </header>
 
     <!-- Основной контент -->
-    <main>
-        <section>
-            <p>FRONTEND &bull; 12 мая 2026</p>
-            <h1>Теория цвета - Как цвет влияет на поведение потребителей</h1>
+    <main class="main">
+        <article class="article">
+            <header class="article__header">
+                <p class="article__date">FRONTEND &bull; <time datetime="2026-05-12">12 мая 2026</time></p>
+                <h1 class="article__title">Теория цвета - Как цвет влияет на поведение потребителей</h1>
+            </header>
 
-            <div>
+            <section class="article__author">
                 <img src="./images/photo-developer.png" alt="Фотография разработчика">
-                <div>
-                    <p>Наталья Васильева</p>
-                    <p>Разработчик</p>
+                <div class="author__info">
+                    <p class="author__name">Наталья Васильева</p>
+                    <p class="author__role">Разработчик</p>
                 </div>
-            </div>
+            </section>
 
-            <img src="./images/computer.jpg" alt="Картинка компьютера">
+            <img class="article__image" src="./images/computer.jpg" alt="Картинка компьютера">
 
-            <div>
+            <section class="article__content">
                 <p>
                     Теория цвета — это особенности эмоционального восприятия человеком тех или иных цветовых решений.
                     Цвета и различные их комбинации влияют на психику человека, а значит, во многом определяют его поведение.
@@ -65,12 +68,12 @@
                     до 90% покупателей (в зависимости от категории продукта) дают положительную или отрицательную оценку
                     товару, основываясь только на его цвете.
                 </p>
-            </div>
-        </section>
+            </section>
+        </article>
     </main>
 
     <!-- Подвал сайта -->
-    <footer>
+    <footer class="footer">
         <p>Все права защищены (c) <time datetime="2026">2026</time></p>
     </footer>
 </body>
