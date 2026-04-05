@@ -1,0 +1,82 @@
+:root {
+    /* Colors */
+    --c-text-primary: #333;
+    --c-text-secondary: #666;
+    --c-text-placeholder: #999;
+    --c-action: #089fe0;
+
+    /* Backgrounds */
+    --bg-main-gradient: linear-gradient(225deg, #ffa5a5 33.09%, rgba(255, 255, 255, 0) 82.34%),
+                linear-gradient(225deg, #fdc5c5 25.45%, rgba(242, 152, 222, 0) 100%),
+                #f39494;
+    --bg-form: #fffefe;
+
+    /* Shadows */
+    --shadow-form-default: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+
+    /* Fonts */
+    --font-family: "Open Sans", sans-serif;
+}
+
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;    
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bg-main-gradient);
+    color: var(--c-text-primary);
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+}
+
+input::placeholder {
+    font-style: italic;
+    color: var(--c-text-placeholder);
+}
+
+button {
+    font-size: 18px;
+    color: #fff;
+    background-color: var(--c-action);
+}
+
+.main {
+    box-shadow: var(--shadow-form-default);
+    background: var(--bg-form);
+}
+
+.main__title {
+    font-weight: 700;
+    font-size: 36px;
+}
+
+.main__subtitle {
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--c-text-secondary);
+}
+
+.main__subtitle a {
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+    color: var(--c-action);
+}
+
+.form__agreement {
+    font-size: 14px;
+    color: var(--c-text-secondary);
+}
+
+.form__agreement a {
+    font-size: 14px;
+    color: var(--c-action);
+}

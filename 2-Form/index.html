@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Форма</title>
+</head>
+<body>
+    <main class="main">
+        <h1 class="main__title">Регистрация</h1>
+        <p class="main__subtitle">Уже есть аккаунт? <a href="#">Войти</a></p>
+
+        <form class="form" action="#" method="post">
+            <label for="companyName">Название компании</label>
+            <input
+                type="text"
+                placeholder="Название компании"
+                id="companyName"
+                name="companyName"
+                required
+            >
+
+            <div>
+                <label for="firstName">Имя</label>
+                <input
+                    type="text"
+                    placeholder="Имя"
+                    id="firstName"
+                    name="firstName"
+                    required
+                >
+                
+                <label for="lastName">Фамилия</label>
+                <input
+                    type="text"
+                    placeholder="Фамилия"
+                    id="lastName"
+                    name="lastName"
+                    required
+                >
+            </div>
+
+            <label for="email">E-mail</label>
+            <input
+                type="email"
+                placeholder="E-mail"
+                id="email"
+                name="email"
+                required
+            >
+
+            <button type="submit">Зарегистрироваться</button>
+
+            <div class="form__agreement">
+                <input type="checkbox" id="agreement" name="agreement">
+                <label for="agreement">Я прочитал и принимаю <a href="#">Условия использования</a></label>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
