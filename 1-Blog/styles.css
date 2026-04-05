@@ -13,6 +13,14 @@
     /* Fonts */
     --font-family: "Roboto", sans-serif;
 
+    /* Spacing */
+    --spacing-xs: 8px;    /* очень маленький */
+    --spacing-sm: 15px;   /* маленький */
+    --spacing-md: 20px;   /* средний */
+    --spacing-lg: 30px;   /* большой */
+    --spacing-xl: 70px;   /* очень большой */
+    --spacing-xxl: 100px; /* огромный */
+
     /* Other */
     --opacity-main: 0.6;
 }
@@ -51,9 +59,13 @@ input::placeholder {
     opacity: var(--opacity-main);
 }
 
+.container {
+    padding: 70px 0 75px;
+}
+
 /* Header starting */
 .header {
-    margin-bottom: 70px;
+    margin-bottom: var(--spacing-xl);
 }
 
 .nav__logo p {
@@ -70,16 +82,16 @@ input::placeholder {
 
 /* Main starting */
 .main {
-    margin-bottom: 100px;
+    margin-bottom: var(--spacing-xxl);
 }
 
 .article__header {
-    margin-bottom: 30px;
+    margin-bottom: var(--spacing-lg);
 }
 
 .article__date {
     opacity: var(--opacity-main);
-    margin-bottom: 15px;
+    margin-bottom: var(--spacing-sm);
 }
 
 .article__title {
@@ -88,7 +100,7 @@ input::placeholder {
 }
 
 .article__author {
-    margin-bottom: 30px;
+    margin-bottom: var(--spacing-lg);
 }
 
 .author__role {
@@ -97,7 +109,7 @@ input::placeholder {
 }
 
 .article__image {
-    margin-bottom: 70px;
+    margin-bottom: var(--spacing-xl);
 }
 
 .article__content {
@@ -110,7 +122,7 @@ input::placeholder {
 }
 
 .article__content p:not(:last-child) {
-    margin-bottom: 20px;
+    margin-bottom: var(--spacing-md);
 }
 /* ------ */
 
