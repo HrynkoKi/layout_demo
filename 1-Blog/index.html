@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Блог</title>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <!-- Навигация -->
+            <nav class="nav" aria-label="Навигация">
+                <div class="nav__content--left">
+                    <a class="nav__logo" href="#">
+                        <div class="nav__logo-icon">B</div>
+                        <span class="nav__logo-text">Мой блог</span>
+                    </a>
+
+                    <ul class="nav__list">
+                        <li class="nav__item"><a class="nav__link" href="#">HTML и CSS</a></li>
+                        <li class="nav__item"><a class="nav__link" href="#">Frontend</a></li>
+                        <li class="nav__item"><a class="nav__link" href="#">Backend</a></li>
+                    </ul>
+                </div>
+
+               <form class="search-form" role="search">
+                    <label class="sr-only" for="search">Поиск</label>
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g opacity="0.1" clip-path="url(#clip0_2_4373)">
+                            <path d="M6.41667 11.0833C8.994 11.0833 11.0833 8.994 11.0833 6.41667C11.0833 3.83934 8.994 1.75 6.41667 1.75C3.83934 1.75 1.75 3.83934 1.75 6.41667C1.75 8.994 3.83934 11.0833 6.41667 11.0833Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M12.25 12.25L9.71249 9.71246" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_2_4373">
+                            <rect width="14" height="14" fill="white" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <input class="search-form__input" id="search" type="search" placeholder="Поиск">
+                    <button class="sr-only search-form__button" type="submit">Найти</button>
+                </form>
+            </nav>
+        </header>
+
+        <!-- Основной контент -->
+        <main class="main">
+            <article class="article">
+                <header class="article__header">
+                    <p class="article__date">FRONTEND <span>&bull;</span> <time datetime="2026-05-12">12 мая 2026</time></p>
+                    <h1 class="article__title">Теория цвета - Как цвет влияет на поведение потребителей</h1>
+                </header>
+
+                <section class="author">
+                    <img class="author__photo" src="./images/photo-developer.png" alt="Фотография разработчика">
+                    <div class="author__info">
+                        <p class="author__name">Наталья Васильева</p>
+                        <p class="author__role">Разработчик</p>
+                    </div>
+                </section>
+
+                <img class="article__image" src="./images/computer.jpg" alt="Картинка компьютера">
+
+                <section class="article__content">
+                    <p>
+                        Теория цвета — это особенности эмоционального восприятия человеком тех или иных цветовых решений.
+                        Цвета и различные их комбинации влияют на психику человека, а значит, во многом определяют его поведение.
+                        Маркетологи и веб-дизайнеры хорошо знают, что правильно подобранная цветовая гамма сайта помогает
+                        привлечь и удержать внимание пользователей, сформировать положительное отношение к продукту,
+                        подтолкнуть посетителей к совершению целевых действий, повысить конверсию.
+                    </p>
+
+                    <p>
+                        Универсального ответа на вопрос, как тот или иной цвет влияет на разных людей, нет.
+                        Эмоциональная и поведенческая реакция каждого человека зависит от личного опыта.
+                        Вместе с тем можно выделить определенные закономерности влияния цветов на поведение пользователей.
+                    </p>
+
+                    <p>
+                        В исследовании «Влияние цвета на маркетинг» (Impact of color on marketing) говорится, что использование
+                        разных цветов может существенно влиять на настроение и поведение потребителей. Утверждается, что от 60
+                        до 90% покупателей (в зависимости от категории продукта) дают положительную или отрицательную оценку
+                        товару, основываясь только на его цвете.
+                    </p>
+                </section>
+            </article>
+        </main>
+
+        <!-- Подвал сайта -->
+        <footer class="footer">
+            <p>Все права защищены (c) <time datetime="2026">2026</time></p>
+        </footer>
+    </div>
+</body>
+</html>
